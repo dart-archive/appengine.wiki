@@ -6,7 +6,7 @@ Users of Google App Engine Managed VMs received a deprecation notification linki
 The breaking changes can be grouped into two parts:
 
 * Request-specific information, such as the currently logged-in user, are no longer available.
-* AppEngine-specific API endpoints will no longer be available in the "flex" model. Though most of the services these APIs provided access to have a similar standard/public Google Cloud API which can be used instead.
+* AppEngine-specific API endpoints will no longer be available in the "flex" model. However most of the services these APIs provided access to have a similar standard/public Google Cloud API which can be used instead.
 
 This page describes what will be necessary for users of Dart's `package:appengine` to transition to the new "flex" model. The version of `package:appengine` this guide is is based upon (at the time of this writing) is `0.4.0-flex.alpha.0+2`.
 
@@ -24,7 +24,7 @@ With the switch to flexible environment the following services will no longer be
 ## Breaking changes: Running locally
 
 ### Running apps locally
-The [gcloud sdk](https://cloud.google.com/sdk/) contains no longer support for running AppEngine apps via `gcloud app run`.  Though it is still possible to run apps locally, even with an emulated datastore service.
+The [gcloud sdk](https://cloud.google.com/sdk/) contains no longer support for running AppEngine apps via `gcloud app run`. However it is still possible to run apps locally, even with an emulated datastore service.
 
 #### Step 1) Starting a datastore service emulator
 
