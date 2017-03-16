@@ -8,7 +8,7 @@ The breaking changes can be grouped into two parts:
 * Request-specific information, such as the currently logged-in user, are no longer available.
 * AppEngine-specific API endpoints will no longer be available in the "flex" model. However most of the services these APIs provided access to have a similar standard/public Google Cloud API which can be used instead.
 
-This page describes what will be necessary for users of Dart's `package:appengine` to transition to the new "flex" model. The version of `package:appengine` this guide is is based upon (at the time of this writing) is `0.4.0-flex.alpha.0+2`.
+This page describes what will be necessary for users of Dart's `package:appengine` to transition to the new "flex" model. The version of `package:appengine` this guide is is based upon (at the time of this writing) is `0.4.0-flex.alpha.0+3`.
 
 ## Breaking changes: Removed services
 
